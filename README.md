@@ -1,16 +1,114 @@
-# React + Vite
+# Java Mentor Bot Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application built with **React + Vite** for the Java Mentor Bot project. The application provides an interactive user interface for Java learning, AI-powered mentoring, quizzes, and educational assistance.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Deployment:** https://java-mentor-bot-fronted.onrender.com
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React 19
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* ESLint
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+* Node.js (v18 or later)
+* npm
+
+### Installation
+
+```bash
+git clone <your-repository-url>
+cd java-mentor-frontend
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```
+http://localhost:5173
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+```bash
+npm run dev
+```
+
+Starts the development server.
+
+```bash
+npm run build
+```
+
+Builds the application for production.
+
+```bash
+npm run preview
+```
+
+Previews the production build locally.
+
+```bash
+npm run lint
+```
+
+Runs ESLint to check code quality.
+
+## Project Structure
+
+```
+java-mentor-frontend/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Deployment
+
+The application is deployed on **Render**.
+
+**Live URL:**
+https://java-mentor-bot-fronted.onrender.com
+
+## Vite Plugins
+
+This project uses the official React plugin for Vite:
+
+* `@vitejs/plugin-react`
+
+## License
+
+This project is intended for educational purposes.
